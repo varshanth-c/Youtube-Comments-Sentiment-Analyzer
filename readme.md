@@ -69,7 +69,7 @@ Set these variables in your RPA tool:
 ## 🛠️ How to Run
 ```bash
 # Clone the repository
-git clone https://github.com/Sudarshan-k1604/RPA.git
+git clone https://github.com/varshanth-c/Youtube-Comments-Sentiment-Analyzer.git
 
 # Open the project in your RPA tool
 # Run the main workflow
